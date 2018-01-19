@@ -1,9 +1,17 @@
 # Meeting Notes (Descending by date)
 
+---
+
 # Scheduled Meeting 
 #### 24 January, 2018 @ 5:00 PM (1700) EDT
 
+Summary of meeting
 
+### Discussion Notes
+
+### Next Steps
+
+#### Next Scheduled Meeting: 
 
 ---
 
@@ -12,7 +20,7 @@
 
 Today we discussed what the overall targets are for the semester and this independent study.  Dr. Na made several observations regarding the state of the paper and work from last semester, along with suggestions of things to fix moving forward.
 
-### Discussion
+### Discussion Notes
 
 #### Timeline + Goals agreed to:
 
@@ -29,5 +37,7 @@ Target is to produce a paper that we are comfortable submitting to a conference.
 If for some reason the results still aren't strong by mid-April, we will likely continue to make some tweaks to the algorithm, and more than likely combine this work with the work from other students for submission with their paper at a later time.
 
 
-### Next scheduled meeting: Wednesday, 24 January 2018 @ 5:00 PM (1700) EDT
+#### Next scheduled meeting: Wednesday, 24 January 2018 @ 5:00 PM (1700) EDT
+
+---
 
