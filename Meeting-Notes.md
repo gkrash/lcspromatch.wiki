@@ -20,6 +20,10 @@ Implement z-Score based on RMSD, compare to Dali result for some 2 proteins, com
 
 Gary needs to correct localError vs myError problem in GH MatchPDB.
 
+Gary needs to modify run scripts to post results to Git
+
+Dr. Na needs to pull together some protein structures to do the matching on.
+
 #### Next Scheduled Meeting: 9 February 2018 @ 2:00 PM (1400) EDT
 
 ---
