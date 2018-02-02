@@ -1,17 +1,36 @@
 # Meeting Notes (Descending by date)
 
----
+# Scheduled Meeting
 
-# Scheduled Meeting 
-#### 24 January, 2018 @ 5:00 PM (1700) EDT
-
-Summary of meeting
+#### 2 Feburary 2018 @ 2:00 PM (1400) EDT
 
 ### Discussion Notes
 
 ### Next Steps
 
+#### Next Scheduled Meeting: 9 February 2018 @ 2:00 PM (1400) EDT
+
+---
+
+# Scheduled Meeting 
+#### 24 January, 2018 @ 5:00 PM (1700) EDT
+
+### Discussion Notes
+
+Met and discussed some of the papers that Dr. Na found related to the project, as well as discussed the changes to the existing program that needed to be made, as well as testing criteria.
+
+### Next Steps
+
+Gary to modify existing program to only 'add to the end' with a single pair
+
+Gary to write summaries of 2-3 of the papers that were provided, and write citations for each
+
+Dr. Na to review papers as well, for applicability.
+
+
 #### Next Scheduled Meeting: 
+
+2 February 2018 - 1400 EDT - 1500 EDT
 
 ---
 
@@ -40,4 +59,3 @@ If for some reason the results still aren't strong by mid-April, we will likely 
 #### Next scheduled meeting: Wednesday, 24 January 2018 @ 5:00 PM (1700) EDT
 
 ---
-
