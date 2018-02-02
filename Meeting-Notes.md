@@ -6,7 +6,19 @@
 
 ### Discussion Notes
 
+Discussed Z-scores, Dali's implementation
+
+Dr. Na to send me a paper on RMSD implementation for protein matching (rotation / translation being the focus of what needs to be worked on)
+
+Covered notes from papers, decided to leave out vector information for now, perhaps in the future we can put that back in.
+
+Discussed the possibility of implementing '20' amino acid types in with what we're doing as well. Likely will be included later on.
+
 ### Next Steps
+
+Implement z-Score based on RMSD, compare to Dali result for some 2 proteins, compare to our algorithm on the same.
+
+Gary needs to correct localError vs myError problem in GH MatchPDB.
 
 #### Next Scheduled Meeting: 9 February 2018 @ 2:00 PM (1400) EDT
 
