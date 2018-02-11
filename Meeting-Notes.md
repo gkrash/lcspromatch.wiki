@@ -1,6 +1,48 @@
 # Meeting Notes (Descending by date)
 
 # Scheduled Meeting
+#### 12 Feburary 2018 @ 3:00 PM (1500) EDT
+
+### Discussion Notes
+
+Gary committed comments all changes he made, but as a summary:
+
+* Re-wrote support / install structure, so it can run on other machines more easily (like my lapotp.)
+
+* Modified and renamed the distance/distance cap calculation so that it makes more sense.  The prior "error limit" that we used was a number far too high to make sense.  I did some analysis on the objects we were using, and pulled this back to being the mean difference between a given pair of C-alpha's at the same location in each protein, plus a standard deviation (or around .04).  This will need some additional analysis.
+
+* Modified the script to more consistently implement base-cases between the different local choices.
+
+* Added some additional collected data from PDB, in the residue number.  This makes comparison within PyMOL a lot easier.
+
+* Implemented some export of data:
+  * Can output "distance to next" CA for both proteins, as well as the difference for import into a spreadsheet or other software for some diagnostics.
+  * Can output the "matched" substructure in PDB format for import into PyMOL and comparison / RMSD analysis
+  * Can output just the CA atoms from each structure as well, if needed (don't believe this is largely useful, so it's really only half-implemented)
+
+* Added a MD file that contains some notes on PyMOL that I've been using to cut / paste in looking at the data we have matched.
+
+RMSD for the "matched" structures is currently sitting slightly higher than the RMSD found for the total structure, but at least it's getting closer now
+
+#### lcsProMatch RMSD (from PyMOL)
+RMSD=4.749
+Starting with 485 atoms, finishing at 327 over 6 cycles
+32.57731959% of original structure thrown away
+
+#### Base Structure RMSD (from PyMOL)
+RMSD=4.296
+Starting with 3831 atoms, finishing at 2698 over 6 cycles
+29.57452362% of original structure thrown away
+
+As to why this happens? - I think since the RMSD takes into account 3d structure, it will cause "more" error because we're ignoring it to a certain degree with our intra-molecular distances.  A good sign, however, is that we're reducing the number of steps we have to do fairly drastically, and maintaining an RMSD similar to the original structure.  only looking at 485 atoms to begin with, out of 3831 in the original structure is a reduction of around ~87% of the structure.  This might be able to be further improved by a better error cap, and/or gap selection criteria.
+
+
+
+
+
+---
+
+# Scheduled Meeting
 
 #### 2 Feburary 2018 @ 2:00 PM (1400) EDT
 
@@ -28,7 +70,7 @@ Dr. Na needs to pull together some protein structures to do the matching on.
 
 ---
 
-# Scheduled Meeting 
+# Scheduled Meeting
 #### 24 January, 2018 @ 5:00 PM (1700) EDT
 
 ### Discussion Notes
@@ -44,7 +86,7 @@ Gary to write summaries of 2-3 of the papers that were provided, and write citat
 Dr. Na to review papers as well, for applicability.
 
 
-#### Next Scheduled Meeting: 
+#### Next Scheduled Meeting:
 
 2 February 2018 - 1400 EDT - 1500 EDT
 
