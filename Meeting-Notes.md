@@ -1,6 +1,74 @@
 # Meeting Notes (Descending by date)
 
 # Scheduled Meeting
+
+#### 2 March 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+### Next Steps
+
+#### Next Scheduled Meeting: 9 March 2018 @ 2:00 PM (1400) EDT
+
+---
+
+# Scheduled Meeting
+
+#### 26 February 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+Gary refactored much of the original program, and data structures into a more generic form, in addition to this, the removal of the 13 angstrom limit seems to have finally fixed the algorithm so that it can match appropriate sections of the matched proteins.  
+
+There's some concern in the ability of the algorithm to match different sections of the protein when substructures are similar at small scales, but different at larger scales, however all in all the results are far more positive than they have been.
+
+### Next Steps
+
+Dr. Na to provide some additional protein structure to match, and Gary to look into domains of proteins to potentially submit to the algorithm to match against eachother, and compare within the PyMOL viewer.
+
+#### Next Scheduled Meeting: 2 March 2018 @ 2:00 PM (1400) EDT
+
+---
+
+# Scheduled Meeting
+
+#### 26 February 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+Showed the results from the new algorithm, which look to be far more promising.  The algorithm is still accepting too many carbon-alphas into the chain, but it's functioning much better.  Dr. Na suggested to ditch the 13 Angstrom limit in scope and continue to calculate across the full structure as an improvement.  He also suggested looking at pulling some functions into subs as debugging wasn't easy for him in the current program structure.
+
+Additionally, we discussed going over the quaternion paper at the next meeting.
+
+### Next Steps
+
+Gary to remove the 13 Angstrom limit, and ensure the rest of the program structure is functioning as designed.  
+
+
+#### Next Scheduled Meeting: 26 February 2018 @ 11:30 AM (1130) EDT
+
+---
+
+# Scheduled Meeting
+
+#### 16 February 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+Met and discussed some of the potential shortcomings of only looking at a single distance from the new C-alpha to the previous ones.  We had a long talk about how to use a complete graph to do this, which is actually more in line with the original implementation, the difference being to calculate the error for all of the distances, instead of comparing them all to find a match, which was erroneously done in the initial implementation.  We also talked some about quaternions and how we can use those to look at our results.
+
+Additionally, the PyMOL viewer, and output from the program of the aligned subset of Carbon-alphas in PDB form  has been instrumental in moving forward, and made visual inspection of the proteins and resulting aligned structures far, far easier.
+
+### Next Steps
+
+Gary's going to rewrite the extension logic to use differences in complete graph to calculate the error.
+
+#### Next Scheduled Meeting: 23 February 2018 @ 2:00 PM (1400) EDT
+
+---
+
+# Scheduled Meeting
+
 #### 12 Feburary 2018 @ 3:00 PM (1500) EDT
 
 ### Discussion Notes
@@ -36,9 +104,7 @@ Starting with 3831 atoms, finishing at 2698 over 6 cycles
 
 As to why this happens? - I think since the RMSD takes into account 3d structure, it will cause "more" error because we're ignoring it to a certain degree with our intra-molecular distances.  A good sign, however, is that we're reducing the number of steps we have to do fairly drastically, and maintaining an RMSD similar to the original structure.  only looking at 485 atoms to begin with, out of 3831 in the original structure is a reduction of around ~87% of the structure.  This might be able to be further improved by a better error cap, and/or gap selection criteria.
 
-
-
-
+#### Next Scheduled Meeting: 16 February 2018 @ 2:00 PM (1400) EDT
 
 ---
 
