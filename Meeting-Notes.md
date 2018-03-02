@@ -6,6 +6,10 @@
 
 ### Discussion Notes
 
+It was later in the week when Gary got the protein structures that were to be aligned with the program, so there was some work to be done in-session in terms of looking at and deciphering the aligned structures.
+
+
+
 ### Next Steps
 
 #### Next Scheduled Meeting: 9 March 2018 @ 2:00 PM (1400) EDT
