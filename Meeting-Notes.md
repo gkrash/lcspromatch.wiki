@@ -12,6 +12,12 @@ It was later in the week when Gary got the protein structures that were to be al
 
 ### Next Steps
 
+
+
+
+
+> Gary and Dr. Na agreed to meet next week, during spring break, as Gary will be speaking at an IBM conference the week of March 19th , and won't be able to make it back into Harrisburg by the meeting time that Friday.
+
 #### Next Scheduled Meeting: 9 March 2018 @ 2:00 PM (1400) EDT
 
 ---
