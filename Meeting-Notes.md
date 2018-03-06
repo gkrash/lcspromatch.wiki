@@ -12,6 +12,8 @@ Dr. Na and Gary talked over the potential shortcomings of the algorithm as it st
 
 Gary's thought is that he wants to investigate starting a new structure when the algorithm "skips" over a pair of atoms. The algorithm should compare the length of the sequences at the end of the algorithm, and the longest should be returned.  This may cause some long runtimes in edge cases, but since the error bound is fairly tight for low string length, the algorithm should not create many unnecessary additional sequences. An additional help for this might be to ignore structures if they only contain 1-2 atoms, or test addition to the larger structures first, before adding to the smaller ones.
 
+Dr. Na advocated for a slightly different technique using longest substring in addition to subsequence, which we will investigate further on the next visit.
+
 
 
 ### Next Steps
@@ -21,6 +23,10 @@ Gary's thought is that he wants to investigate starting a new structure when the
 
 
 > Gary and Dr. Na agreed to meet next week, during spring break, as Gary will be speaking at an IBM conference the week of March 19th , and won't be able to make it back into Harrisburg by the meeting time that Friday.
+
+Gary will work on implementing the changes he talked about, and attempt to choose some domains to pull test proteins from. 
+
+Dr. Na will continue to talk about his version of the algorithm next time.
 
 #### Next Scheduled Meeting: 9 March 2018 @ 2:00 PM (1400) EDT
 
