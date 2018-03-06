@@ -8,6 +8,10 @@
 
 It was later in the week when Gary got the protein structures that were to be aligned with the program, so there was some work to be done in-session in terms of looking at and deciphering the aligned structures.
 
+Dr. Na and Gary talked over the potential shortcomings of the algorithm as it stands.  Gary's line of thinking was that the starting point for the algorithm was potentially causing issues.  The LCS algorithm is obviously still correct, however the fitness measure of a complete graph measured on the structure starting at the 'first' backbone was causing a lack of alignment.
+
+Gary's thought is that he wants to investigate starting a new structure when the algorithm "skips" over a pair of atoms. The algorithm should compare the length of the sequences at the end of the algorithm, and the longest should be returned.  This may cause some long runtimes in edge cases, but since the error bound is fairly tight for low string length, the algorithm should not create many unnecessary additional sequences. An additional help for this might be to ignore structures if they only contain 1-2 atoms, or test addition to the larger structures first, before adding to the smaller ones.
+
 
 
 ### Next Steps
