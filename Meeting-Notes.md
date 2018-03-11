@@ -6,9 +6,13 @@
 
 ### Discussion Notes
 
+Gary and Dr. Na discussed thoughts around how to offset the local optima imposed by measuring fitness as distance from the substructure that's already been created.  By starting at the "beginning" the "match" is weighted toward the beginning of the structure.  There was some talk about using longest common substring in conjunction with longest common subsequence to get rid of this local optima - but it was determined that at least for now, we'd be losing out on later strings.  Gary also had a few ideas around cutting the search off at the point that 50% or more C-Alpha's were matched, if we were to do multiple searches, in order to reduce the runtime.
+
+After being at home and thinking for a bit, Gary also had an idea to scan the protein chains first, obtaining the longest subsequence, with the caveat of no more than 1 sequential skip.  (similar to substring, but allowing for small errors), we could then run through a slight modification of the existing algorithm, starting at this largest (or perhaps the 2-3 largest) substructure - then being able to see which of the alignments is best.  This wouldn't affect the big-O notation of the algorithm - and ideally allow us to exit the optimization issue we have.
 
 ### Next Steps
 
+Gary to continue refining the program to attempt to resolve the local optima issue.  We will meet next week, but the 23rd, we made up for over Spring Break, as Gary will be out-of-state on a business trip he can't get out of.
 
 #### Next Scheduled Meeting: 16 March 2018 @ 2:00 PM (1400) EDT
 
