@@ -2,6 +2,19 @@
 
 # Scheduled Meeting
 
+#### 16 March 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+### Next Steps
+
+#### Next Scheduled Meeting: 30 March 2018 @ 2:00 PM (1400) EDT
+
+---
+
+
+# Scheduled Meeting
+
 #### 9 March 2018 @ 2:00 PM (1400) EDT
 
 ### Discussion Notes
