@@ -2,11 +2,38 @@
 
 # Scheduled Meeting
 
-#### 16 March 2018 @ 2:00 PM (1400) EDT
+#### 30 March 2018 @ 2:00 PM (1400) EDT
 
 ### Discussion Notes
 
 ### Next Steps
+
+#### Next Scheduled Meeting: 6 April 2018 @ 2:00 PM (1400) EDT
+
+---
+
+
+# Scheduled Meeting
+
+#### 16 March 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+Gary and Dr. Na met for well over an hour to discuss further the issues surrounding the local optima problem in the algorithm.  It worked out that they had similar, but slightly different approaches.  Gary's being a 2-part algorithm that first used a version of the same algorithm with limited skips to find large sequences of well-aligned points, then using the original algorithm starting in the middle of some small number (2-3) of the top finds to produce the final alignment.
+
+Dr. Na's version essentially performed the same task, but on a single run-through, maintaining multiple data items within the matrix.
+
+Data item description:
+
+LCUS - Longest Common Unbroken Sequence - using the Longest Common Substring type algorithm to maintain the longest unbroken alignment sequence ending at the current cell.  If the LCUS is starting anew, this will simply be a pointer back at the current cell.  We will also store length of the subsequence (starting at 1).
+
+LCS*n* - Longest Common Subsequence - using the Longest Common Subsequence (the algorithm we're already using) to maintain the longest *n* subsequences available.  This is important as we likely want to maintain some small number of these as we proceed in our alignments.  We will also store length and error for the subsequence, starting at 1 and 0, respectively.
+
+(Gary apologizes for not typing these up closer to when the meeting happened, I had them typed into my note taking app in my laptop, and forgot to paste them into Github and publish).
+
+### Next Steps
+
+Gary will get to revising the code to function in the above technique.  As discussed prior, Gary will be in all day meetings + presentations at the IBM Think conference all next week and will not be around Friday March, 23rd.  This meeting was "made up for" during spring break.  Gary will also look into pulling together some more test data if this revised algorithm appears to create some good results with the known data sets we have now.  Otherwise we will discuss results on the meeting on the 30th.
 
 #### Next Scheduled Meeting: 30 March 2018 @ 2:00 PM (1400) EDT
 
