@@ -2,11 +2,33 @@
 
 # Scheduled Meeting
 
-#### 30 March 2018 @ 2:00 PM (1400) EDT
+#### 6 April 2018 @ 2:00 PM (1400) EDT
 
 ### Discussion Notes
 
 ### Next Steps
+
+#### Next Scheduled Meeting: 13 April 2018 @ 2:00 PM (1400) EDT
+
+---
+
+# Scheduled Meeting
+
+#### 30 March 2018 @ 2:00 PM (1400) EDT
+
+### Discussion Notes
+
+Gary successfully rewrote the program to include the "substring" technique that we discussed last time.  Essentially this is similar to subsequence, except that it does not allow for skipping.  This appears to align the existing structures that we had been working on in a way that is more in line with what we expected (reducing the local optimization issue present in the prior algorithm).
+
+Gary also chose a given domain from the CATH database with 6 component proteins, and wrote a quick script to align them all against each other, and gathered statistics from them.  The chains all were aligned very tightly to each other, to the point that only a small number of Carbon-alpha's were unaligned. This doesn't really seem statistically significant, so we will likely not use these results in any way.
+
+### Next Steps
+
+Dr. Na suggested that we look at functional similarity within different chains, and compare alignments between those. Gary will attempt to choose some of these with Dr. Na's help.  
+
+Dr Na also had to step out around 3:15 PM or so, which cut our meeting time short today, as Gary has a 4 PM call that he needed to attend.  Gary will do some more reading about functional similarity in protein families and get back to Dr. Na via email as to some potential candidates.
+
+Gary opted to stay for another hour after Dr. Na returned and we discussed next steps.  We found a site regarding functional similarity of proteins, along with known similar residues that we can pull from.  We decided to run the program as it stands on a set of these, located [here](http://www.cathdb.info/version/v4_2_0/superfamily/1.20.80.10/funfam/2751/files/stockholm?task_id=&max_sequences=200&onlyseq=1). Dr. Na also asked Gary to look into implementing RMSD in the program as well, to get an idea of how good the alignment is once it's completed.
 
 #### Next Scheduled Meeting: 6 April 2018 @ 2:00 PM (1400) EDT
 
